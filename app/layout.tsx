@@ -109,13 +109,13 @@ export default function RootLayout({
               {/* Brand */}
               <div>
                 <Link href="/" className="inline-flex items-center gap-2.5 mb-3 group focus:outline-none" aria-label="TheBuyingSavvy Homepage">
-                  <div className="relative w-8 h-8 rounded-lg overflow-hidden border border-white/15 shadow-sm shrink-0">
+                  <div className="relative w-8 h-8 rounded-lg overflow-hidden bg-white border border-white/15 shadow-sm shrink-0">
                     <Image
                       src="/brand/logo-full.png"
                       alt="TheBuyingSavvy"
                       fill
                       sizes="32px"
-                      className="object-cover group-hover:scale-105 transition-transform"
+                      className="object-contain group-hover:scale-105 transition-transform"
                     />
                   </div>
                   <span className="text-white font-bold text-lg bg-clip-text text-transparent bg-gradient-to-r from-white via-blue-100 to-blue-300">
