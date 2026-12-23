@@ -17,7 +17,7 @@ export function getSiteUrl(): string {
   }
 
   // Canonical production URL for TheBuyingSavvy
-  return "https://paisavasooldaily.worthly.workers.dev";
+  return "https://thebuyingsavy.worthly.workers.dev";
 }
 
 export const SITE_CONFIG = {
