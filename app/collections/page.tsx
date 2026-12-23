@@ -4,7 +4,7 @@ import CollectionsClient from '@/components/CollectionsClient';
 
 export function generateMetadata(): Metadata {
   const baseUrl = getSiteUrl();
-  const title = 'Curated Product Collections — Top Picks & Recommendations | Paisavasooldaily';
+  const title = 'Curated Product Collections — Top Picks & Recommendations | TheBuyingSavvy';
   const description =
     'Explore curated product collections across Best Value, Premium Picks, Everyday Essentials, and Smart Buys researched from customer reviews and technical specs in India.';
   const canonical = `${baseUrl}/collections`;
@@ -20,14 +20,14 @@ export function generateMetadata(): Metadata {
       title,
       description,
       url: canonical,
-      siteName: 'Paisavasooldaily',
+      siteName: 'TheBuyingSavvy',
       type: 'website',
       images: [
         {
           url: ogImage,
           width: 1200,
           height: 630,
-          alt: 'Curated Product Collections — Paisavasooldaily',
+          alt: 'Curated Product Collections — TheBuyingSavvy',
         },
       ],
     },

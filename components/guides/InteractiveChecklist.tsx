@@ -271,7 +271,7 @@ export default function InteractiveChecklist({
         <div className="space-y-2 text-center sm:text-left">
           <div className="inline-flex items-center gap-1.5 text-blue-400 font-mono text-xs uppercase tracking-wider font-bold">
             <CheckCircle2 size={16} />
-            Paisavasooldaily Curated Catalog
+            TheBuyingSavvy Curated Catalog
           </div>
           <h4 className="text-xl font-bold text-white">
             Looking for products that already pass this 12-point audit?

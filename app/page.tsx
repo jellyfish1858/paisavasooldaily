@@ -26,7 +26,7 @@ export default async function StorefrontHome() {
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Paisavasooldaily",
+    name: "TheBuyingSavvy",
     url: baseUrl,
     inLanguage: "en-IN",
     description:
@@ -41,7 +41,7 @@ export default async function StorefrontHome() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "Paisavasooldaily",
+    name: "TheBuyingSavvy",
     url: baseUrl,
     logo: `${baseUrl}/brand/logo-full.png`,
     description:

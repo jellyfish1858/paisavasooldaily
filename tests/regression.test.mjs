@@ -685,7 +685,7 @@ import {
 
 test('generateHomeMeta generates canonical, og, and twitter tags', () => {
   const meta = generateHomeMeta('https://paisavasooldaily.worthly.workers.dev');
-  assert.ok(meta.title.includes('Paisavasooldaily'));
+  assert.ok(meta.title.includes('TheBuyingSavvy'));
   assert.ok(meta.description.length > 20);
   assert.equal(meta.canonical, 'https://paisavasooldaily.worthly.workers.dev');
   assert.equal(meta.ogType, 'website');
@@ -707,7 +707,7 @@ test('generateProductMeta generates dynamic meta title with category and descrip
   const meta = generateProductMeta(mockProduct, 'https://paisavasooldaily.worthly.workers.dev');
   assert.equal(
     meta.title,
-    'Sony WH-1000XM5 Wireless Headphones | Electronics & Tech Accessories | Paisavasooldaily'
+    'Sony WH-1000XM5 Wireless Headphones | Electronics & Tech Accessories | TheBuyingSavvy'
   );
   assert.ok(meta.description.includes('Industry-leading noise canceling'));
   assert.ok(meta.description.includes('Battery: 30 hours'));
@@ -727,7 +727,7 @@ test('generateCollectionMeta generates dynamic meta title and description with p
   };
 
   const meta = generateCollectionMeta(mockCollection, 'https://paisavasooldaily.worthly.workers.dev');
-  assert.equal(meta.title, 'Best Value Collection — Curated Top Picks | Paisavasooldaily');
+  assert.equal(meta.title, 'Best Value Collection — Curated Top Picks | TheBuyingSavvy');
   assert.ok(meta.description.includes('ranked by real customer choices'));
   assert.ok(meta.description.includes('12'));
   assert.equal(
@@ -740,7 +740,7 @@ test('getOrganizationSchema returns valid Organization JSON-LD', () => {
   const schema = getOrganizationSchema('https://paisavasooldaily.worthly.workers.dev');
   assert.equal(schema['@context'], 'https://schema.org');
   assert.equal(schema['@type'], 'Organization');
-  assert.equal(schema.name, 'Paisavasooldaily');
+  assert.equal(schema.name, 'TheBuyingSavvy');
   assert.ok(schema.url);
   assert.ok(schema.logo);
   assert.ok(schema.contactPoint);
@@ -1487,7 +1487,7 @@ test('CONTACT_EMAIL environment variable configuration and conditional rendering
   }
 });
 
-test('Rebrand to Paisavasooldaily: Navbar, Footer, Logo assets, and Metadata integrity', async () => {
+test('Rebrand to TheBuyingSavvy: Navbar, Footer, Logo assets, and Metadata integrity', async () => {
   const fs = await import('node:fs');
   const path = await import('node:path');
 
@@ -1503,23 +1503,23 @@ test('Rebrand to Paisavasooldaily: Navbar, Footer, Logo assets, and Metadata int
   // 2. Navbar brand name and logo alt text
   const navbarPath = path.resolve(process.cwd(), 'components/Navbar.tsx');
   const navbarContent = fs.readFileSync(navbarPath, 'utf8');
-  assert.ok(navbarContent.includes('alt="Paisavasooldaily"'), 'Navbar logo alt must be Paisavasooldaily');
-  assert.ok(navbarContent.includes('Paisavasooldaily'), 'Navbar brand text must be Paisavasooldaily');
-  assert.ok(navbarContent.includes('aria-label="Paisavasooldaily Homepage"'), 'Navbar link aria-label must reference Paisavasooldaily');
+  assert.ok(navbarContent.includes('alt="TheBuyingSavvy"'), 'Navbar logo alt must be TheBuyingSavvy');
+  assert.ok(navbarContent.includes('TheBuyingSavvy'), 'Navbar brand text must be TheBuyingSavvy');
+  assert.ok(navbarContent.includes('aria-label="TheBuyingSavvy Homepage"'), 'Navbar link aria-label must reference TheBuyingSavvy');
 
   // 3. Footer brand name, logo alt, and copyright in app/layout.tsx
   const layoutPath = path.resolve(process.cwd(), 'app/layout.tsx');
   const layoutContent = fs.readFileSync(layoutPath, 'utf8');
-  assert.ok(layoutContent.includes('alt="Paisavasooldaily"'), 'Footer logo alt must be Paisavasooldaily');
-  assert.ok(layoutContent.includes('aria-label="Paisavasooldaily Homepage"'), 'Footer link aria-label must reference Paisavasooldaily');
-  assert.ok(layoutContent.includes('© 2026 Paisavasooldaily. All rights reserved.'), 'Footer copyright must reference Paisavasooldaily');
+  assert.ok(layoutContent.includes('alt="TheBuyingSavvy"'), 'Footer logo alt must be TheBuyingSavvy');
+  assert.ok(layoutContent.includes('aria-label="TheBuyingSavvy Homepage"'), 'Footer link aria-label must reference TheBuyingSavvy');
+  assert.ok(layoutContent.includes('© 2026 TheBuyingSavvy. All rights reserved.'), 'Footer copyright must reference TheBuyingSavvy');
 
   // 4. Schema and Metadata branding
   const orgSchema = getOrganizationSchema();
-  assert.equal(orgSchema.name, 'Paisavasooldaily', 'Organization schema name must be Paisavasooldaily');
+  assert.equal(orgSchema.name, 'TheBuyingSavvy', 'Organization schema name must be TheBuyingSavvy');
 
   const homeMeta = generateHomeMeta();
-  assert.ok(homeMeta.title.includes('Paisavasooldaily'), 'Home meta title must include Paisavasooldaily');
+  assert.ok(homeMeta.title.includes('TheBuyingSavvy'), 'Home meta title must include TheBuyingSavvy');
 });
 
 

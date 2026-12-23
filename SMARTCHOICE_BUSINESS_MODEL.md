@@ -1,7 +1,7 @@
-# Paisavasooldaily Storefront — Business Model & Product Philosophy Lock
+# TheBuyingSavvy Storefront — Business Model & Product Philosophy Lock
 
 > **Status**: Locked & Canonical Architecture Principle  
-> **Platform**: Paisavasooldaily Storefront  
+> **Platform**: TheBuyingSavvy Storefront  
 > **Tagline**: *Research before you buy.*  
 > **Core Purpose**: A product research and decision-support platform dedicated to helping buyers understand products, evaluate trade-offs, and make informed purchase decisions with fewer regrets.
 
@@ -10,11 +10,11 @@
 ## 1. Executive Summary & Core Positioning
 
 ### Core Positioning
-> **PAISAVASOOLDAILY STOREFRONT**  
+> **THEBUYINGSAVVY STOREFRONT**  
 > *Research before you buy.*  
 > We research products, compare the important trade-offs, and curate useful choices so you can buy with fewer regrets.
 
-Paisavasooldaily Storefront is **not** an affiliate catalog, a coupon site, or an automated product aggregator. It is an **editorial research and decision-support destination**.
+TheBuyingSavvy Storefront is **not** an affiliate catalog, a coupon site, or an automated product aggregator. It is an **editorial research and decision-support destination**.
 
 ### The Value Journey
 ```
@@ -22,7 +22,7 @@ Research → Compare → Analyze → Curate → Help the Buyer Decide → Amazon
 ```
 
 * **Instagram & Social Media**: Acquisition, discovery, and summary channels.
-* **Paisavasooldaily Website**: The core research, detailed analysis, and decision destination.
+* **TheBuyingSavvy Website**: The core research, detailed analysis, and decision destination.
 * **Amazon**: The fulfillment and monetization destination via properly tagged, compliant affiliate links.
 
 ### Primary Development Principle
@@ -38,7 +38,7 @@ $$\text{Traffic} \longrightarrow \text{Clickbait} \longrightarrow \text{Amazon C
 
 All content, database records, UI components, editorial text, and marketing assets must adhere to these absolute rules:
 
-1. **Research-Based Truthfulness**: Paisavasooldaily produces editorial research, syntheses of user sentiment, technical spec analysis, and curated trade-offs. It does **not** claim hands-on laboratory or personal testing unless physical, verified testing actually occurred and is documented with verifiable evidence.
+1. **Research-Based Truthfulness**: TheBuyingSavvy produces editorial research, syntheses of user sentiment, technical spec analysis, and curated trade-offs. It does **not** claim hands-on laboratory or personal testing unless physical, verified testing actually occurred and is documented with verifiable evidence.
 2. **No Fabricated Trust Signals**: Never invent, generate, or display artificial social proof, fictional review counts, simulated star ratings, or manufactured purchase counts.
 3. **Information First, Monetization Second**: Every page must deliver independent educational value. A visitor who never clicks an Amazon link must still walk away with a clear understanding of the product and its trade-offs.
 4. **Transparent Methodology**: Always disclose the research basis, sources analyzed, and last reviewed/updated date for every product entry.
@@ -46,9 +46,9 @@ All content, database records, UI components, editorial text, and marketing asse
 
 ---
 
-## 3. THINGS PAISAVASOOLDAILY MUST NEVER CLAIM
+## 3. THINGS THEBUYINGSAVVY MUST NEVER CLAIM
 
-Under no circumstances may Paisavasooldaily content, copy, metadata, or UI include any of the following claims or elements unless explicit, verified empirical evidence exists:
+Under no circumstances may TheBuyingSavvy content, copy, metadata, or UI include any of the following claims or elements unless explicit, verified empirical evidence exists:
 
 ### Prohibited Testing & Personal Experience Claims
 * ❌ *"We tested this product"*
@@ -60,8 +60,8 @@ Under no circumstances may Paisavasooldaily content, copy, metadata, or UI inclu
 * ❌ Any language implying physical laboratory benchmarking or hands-on consumer testing when only desk/editorial research was performed.
 
 ### Prohibited Deceptive Metrics & Artificial Urgency
-* ❌ **Star Ratings** (e.g., "4.9 / 5.0 Stars" presented as Paisavasooldaily ratings)
-* ❌ **User Review Counts** (e.g., "Based on 1,420 Paisavasooldaily reviews")
+* ❌ **Star Ratings** (e.g., "4.9 / 5.0 Stars" presented as TheBuyingSavvy ratings)
+* ❌ **User Review Counts** (e.g., "Based on 1,420 TheBuyingSavvy reviews")
 * ❌ **Fake Reviews & Fabricated Testimonials** (e.g., fictitious customer quotes or persona reviews)
 * ❌ **Arbitrary Numerical Scores** (e.g., "Performance: 94/100", "Value: 88/100", "Durability: 91/100")
 * ❌ **Fake Purchase Counts** (e.g., "320 bought in the last 24 hours")
@@ -73,7 +73,7 @@ Under no circumstances may Paisavasooldaily content, copy, metadata, or UI inclu
 
 ## 4. PRODUCT PAGE PHILOSOPHY
 
-Every product page on Paisavasooldaily must serve as a comprehensive, objective buying dossier. A visitor should be able to read the page and immediately resolve doubts, compare alternatives, and understand real-world limitations.
+Every product page on TheBuyingSavvy must serve as a comprehensive, objective buying dossier. A visitor should be able to read the page and immediately resolve doubts, compare alternatives, and understand real-world limitations.
 
 ### Standard 13-Part Product Dossier Architecture
 Each product entry must follow this structured structure:
@@ -105,7 +105,7 @@ Each product entry must follow this structured structure:
 
 ## 5. ANTI-REGRET MATRIX PHILOSOPHY
 
-The **Anti-Regret Matrix** is Paisavasooldaily's signature decision framework. It replaces misleading numerical scores with grounded, qualitative assessments.
+The **Anti-Regret Matrix** is TheBuyingSavvy's signature decision framework. It replaces misleading numerical scores with grounded, qualitative assessments.
 
 ### Principles of the Anti-Regret Matrix
 * **No Numerical Points**: Never use pseudo-scientific numbers like `9.4/10` or `85%`.
@@ -129,12 +129,12 @@ The **Anti-Regret Matrix** is Paisavasooldaily's signature decision framework. I
 ## 6. AFFILIATE BUSINESS MODEL
 
 ### Monetization Principle
-* Paisavasooldaily monetizes through the **Amazon Associates Program** and related affiliate partnerships.
+* TheBuyingSavvy monetizes through the **Amazon Associates Program** and related affiliate partnerships.
 * Affiliate links are a **monetization layer**, not the product itself.
 * The business earns commissions by providing decision clarity that leads to high-intent, qualifying purchases with low return rates (minimizing buyer remorse).
 
 ### Compliance & Standards
-* **Affiliate Disclosure**: Prominent, clear statement on every page containing affiliate links (e.g., *"As an Amazon Associate, Paisavasooldaily earns from qualifying purchases at no extra cost to you."*).
+* **Affiliate Disclosure**: Prominent, clear statement on every page containing affiliate links (e.g., *"As an Amazon Associate, TheBuyingSavvy earns from qualifying purchases at no extra cost to you."*).
 * **No Price Deception**: Real-time Amazon prices fluctuate; clearly indicate that prices and availability are subject to change on Amazon.
 * **Unbiased Recommendations**: Affiliate commission rates must never dictate whether a product is recommended or criticized. If a popular product has major flaws, the "Skip If" section must highlight them explicitly.
 
@@ -142,7 +142,7 @@ The **Anti-Regret Matrix** is Paisavasooldaily's signature decision framework. I
 
 ## 7. MULTI-CHANNEL GROWTH MODEL
 
-Paisavasooldaily is designed for a **one-to-many content leverage model**. High-depth research conducted for a single product must be repurposed into multi-channel distribution assets.
+TheBuyingSavvy is designed for a **one-to-many content leverage model**. High-depth research conducted for a single product must be repurposed into multi-channel distribution assets.
 
 ```
                   ┌──► Website Product Analysis Dossier
@@ -165,7 +165,7 @@ Asset Dossier ────┼──► Instagram Reel (Quick Take & "Skip If")
 
 ## 8. SUMMARY FOR ALL FUTURE DEVELOPMENT
 
-| Dimension | Previous / Outdated Pattern | Canonical Paisavasooldaily Pattern |
+| Dimension | Previous / Outdated Pattern | Canonical TheBuyingSavvy Pattern |
 | :--- | :--- | :--- |
 | **Identity** | Generic affiliate product storefront | Product research & decision-support platform |
 | **Tagline** | Unspecified | *Research before you buy.* |

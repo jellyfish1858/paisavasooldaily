@@ -88,7 +88,7 @@ export default function BeautyWelcomePopup() {
           {/* Header Badge */}
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-pink-500/10 border border-pink-500/30 text-pink-300 mb-4 shadow-sm">
             <span>✨</span>
-            <span>NEW ON PAISAVASOOLDAILY • FOR MEN &amp; WOMEN</span>
+            <span>NEW ON THEBUYINGSAVVY • FOR MEN &amp; WOMEN</span>
           </div>
 
           {/* Headline */}
@@ -101,7 +101,7 @@ export default function BeautyWelcomePopup() {
 
           {/* Persuasive Hook with Daily Lifestyle Focus */}
           <p className="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6 font-body">
-            The everyday beauty, grooming &amp; fashion staples most women and men actually use in their daily lifestyle — researched from customer reviews and product specifications. Instead of navigating confusing marketplace listings, Paisavasooldaily provides direct retailer links and highlights real trade-offs so you can shop with confidence.
+            The everyday beauty, grooming &amp; fashion staples most women and men actually use in their daily lifestyle — researched from customer reviews and product specifications. Instead of navigating confusing marketplace listings, TheBuyingSavvy provides direct retailer links and highlights real trade-offs so you can shop with confidence.
           </p>
 
           {/* Quick Visual Highlights */}

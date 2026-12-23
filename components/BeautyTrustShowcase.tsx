@@ -59,7 +59,7 @@ export default function BeautyTrustShowcase({
                 Marketplace Seller Awareness
               </h3>
               <p className="text-xs text-slate-300 leading-relaxed">
-                When official brand stores run low on stock on large marketplaces, listings may change sellers. Paisavasooldaily links to established marketplace listings and recommends checking seller ratings and return policies before completing checkout.
+                When official brand stores run low on stock on large marketplaces, listings may change sellers. TheBuyingSavvy links to established marketplace listings and recommends checking seller ratings and return policies before completing checkout.
               </p>
             </div>
 
@@ -85,7 +85,7 @@ export default function BeautyTrustShowcase({
                 Your Monthly Restock &amp; Upgrade Hub
               </h3>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Stop wasting valuable time sifting through hundreds of unvetted marketplace search results. <em>Bookmark Paisavasooldaily</em>: whenever you need your routine refill or a wardrobe update, explore our product breakdowns and compare specs before buying.
+                Stop wasting valuable time sifting through hundreds of unvetted marketplace search results. <em>Bookmark TheBuyingSavvy</em>: whenever you need your routine refill or a wardrobe update, explore our product breakdowns and compare specs before buying.
               </p>
             </div>
           </div>

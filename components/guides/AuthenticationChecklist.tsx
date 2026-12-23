@@ -368,7 +368,7 @@ export default function AuthenticationChecklist({
             Skip the clone lottery with curated picks
           </h4>
           <p className="text-xs sm:text-sm text-slate-300">
-            Every product showcased on Paisavasooldaily links directly to official or highly rated retailer stores.
+            Every product showcased on TheBuyingSavvy links directly to official or highly rated retailer stores.
           </p>
         </div>
         <Link

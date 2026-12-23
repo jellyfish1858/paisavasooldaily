@@ -56,7 +56,7 @@ function truncateText(text: string, maxLength = 160): string {
  */
 export function generateHomeMeta(customBaseUrl?: string): SeoMetaResult {
   const baseUrl = resolveBaseUrl(customBaseUrl);
-  const title = "Paisavasooldaily — Curated Product Picks & Anti-Regret Research";
+  const title = "TheBuyingSavvy — Curated Product Picks & Anti-Regret Research";
   const description =
     "Independent editorial product research, Anti-Regret matrix analysis of customer reviews and product specifications, and curated recommendations before buying across Beauty, Skincare & Grooming for Men and Women, and Tech Accessories in India.";
   const canonical = baseUrl;
@@ -64,7 +64,7 @@ export function generateHomeMeta(customBaseUrl?: string): SeoMetaResult {
   const ogType: "website" = "website";
 
   const keywords = [
-    "Paisavasooldaily",
+    "TheBuyingSavvy",
     "India product reviews",
     "Beauty and Fashion picks",
     "Everyday lifestyle skincare and grooming for men and women",
@@ -94,7 +94,7 @@ export function generateHomeMeta(customBaseUrl?: string): SeoMetaResult {
       title,
       description,
       url: canonical,
-      siteName: "Paisavasooldaily",
+      siteName: "TheBuyingSavvy",
       locale: "en_IN",
       type: ogType,
       images: [
@@ -102,7 +102,7 @@ export function generateHomeMeta(customBaseUrl?: string): SeoMetaResult {
           url: ogImage,
           width: 1200,
           height: 630,
-          alt: "Paisavasooldaily — Curated Product Picks & Editorial Research",
+          alt: "TheBuyingSavvy — Curated Product Picks & Editorial Research",
         },
       ],
     },
@@ -153,7 +153,7 @@ export function generateProductMeta(
   const canonical = `${baseUrl}/product/${slug}`;
 
   // Product Name + Category title
-  const title = `${rawTitle} | ${category} | Paisavasooldaily`;
+  const title = `${rawTitle} | ${category} | TheBuyingSavvy`;
 
   // Quick take + key specs description
   const quickTake = cleanText(
@@ -200,7 +200,7 @@ export function generateProductMeta(
       title,
       description,
       url: canonical,
-      siteName: "Paisavasooldaily",
+      siteName: "TheBuyingSavvy",
       locale: "en_IN",
       type: ogType,
       images: [
@@ -208,7 +208,7 @@ export function generateProductMeta(
           url: ogImage,
           width: 1200,
           height: 630,
-          alt: `${rawTitle} — Paisavasooldaily Curated Pick`,
+          alt: `${rawTitle} — TheBuyingSavvy Curated Pick`,
         },
       ],
     },
@@ -259,7 +259,7 @@ export function generateCollectionMeta(
   const count = Number(collection.count || collection.products?.length || 0);
 
   // Dynamic meta title: collection name
-  const title = `${rawName} Collection — Curated Top Picks | Paisavasooldaily`;
+  const title = `${rawName} Collection — Curated Top Picks | TheBuyingSavvy`;
 
   // Dynamic meta description: collection description + product count
   let rawDesc = cleanText(collection.description);
@@ -294,7 +294,7 @@ export function generateCollectionMeta(
       title,
       description,
       url: canonical,
-      siteName: "Paisavasooldaily",
+      siteName: "TheBuyingSavvy",
       locale: "en_IN",
       type: ogType,
       images: [
@@ -302,7 +302,7 @@ export function generateCollectionMeta(
           url: ogImage,
           width: 1200,
           height: 630,
-          alt: `${rawName} — Paisavasooldaily Curated Collection`,
+          alt: `${rawName} — TheBuyingSavvy Curated Collection`,
         },
       ],
     },

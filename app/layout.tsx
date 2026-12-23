@@ -17,13 +17,13 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: {
-    default: "Paisavasooldaily — Curated Product Picks & Anti-Regret Research",
-    template: "%s | Paisavasooldaily",
+    default: "TheBuyingSavvy — Curated Product Picks & Anti-Regret Research",
+    template: "%s | TheBuyingSavvy",
   },
   description:
     "Unbiased editorial product research, comprehensive Anti-Regret matrix analysis of customer reviews and product specifications, and curated recommendations across Beauty, Grooming & Fashion lifestyle for men and women, plus Tech & Accessories in India.",
   keywords: [
-    "Paisavasooldaily",
+    "TheBuyingSavvy",
     "Beauty and Fashion picks",
     "Direct retailer links with customer review insights",
     "Daily skincare grooming lifestyle for women and men",
@@ -43,11 +43,11 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title: "Paisavasooldaily — Curated Product Picks & Anti-Regret Research",
+    title: "TheBuyingSavvy — Curated Product Picks & Anti-Regret Research",
     description:
       "Unbiased editorial product research, comprehensive Anti-Regret matrix analysis of customer reviews and product specifications, and curated recommendations across Beauty, Fashion, Grooming, and Tech Accessories in India.",
     url: getSiteUrl(),
-    siteName: "Paisavasooldaily",
+    siteName: "TheBuyingSavvy",
     locale: "en_IN",
     type: "website",
     images: [
@@ -55,13 +55,13 @@ export const metadata: Metadata = {
         url: `${getSiteUrl()}/og-default.jpg`,
         width: 1200,
         height: 630,
-        alt: "Paisavasooldaily — Curated Product Picks & Editorial Research",
+        alt: "TheBuyingSavvy — Curated Product Picks & Editorial Research",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Paisavasooldaily — Curated Product Picks & Anti-Regret Research",
+    title: "TheBuyingSavvy — Curated Product Picks & Anti-Regret Research",
     description:
       "Unbiased editorial product research, comprehensive Anti-Regret matrix analysis of customer reviews and product specifications, and curated recommendations across Beauty, Fashion, Grooming, and Tech Accessories in India.",
     images: [`${getSiteUrl()}/og-default.jpg`],
@@ -109,18 +109,18 @@ export default function RootLayout({
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
               {/* Brand */}
               <div>
-                <Link href="/" className="inline-flex items-center gap-2.5 mb-3 group focus:outline-none" aria-label="Paisavasooldaily Homepage">
+                <Link href="/" className="inline-flex items-center gap-2.5 mb-3 group focus:outline-none" aria-label="TheBuyingSavvy Homepage">
                   <div className="relative w-8 h-8 rounded-lg overflow-hidden border border-white/15 shadow-sm shrink-0">
                     <Image
                       src="/brand/logo-full.png"
-                      alt="Paisavasooldaily"
+                      alt="TheBuyingSavvy"
                       fill
                       sizes="32px"
                       className="object-cover group-hover:scale-105 transition-transform"
                     />
                   </div>
                   <span className="text-white font-bold text-lg bg-clip-text text-transparent bg-gradient-to-r from-white via-blue-100 to-blue-300">
-                    Paisavasooldaily
+                    TheBuyingSavvy
                   </span>
                 </Link>
                 <p className="text-slate-400 text-sm leading-relaxed">
@@ -193,7 +193,7 @@ export default function RootLayout({
             {/* Divider */}
             <div className="border-t border-white/10 pt-8">
               <div className="text-center text-slate-500 text-sm">
-                <p>© 2026 Paisavasooldaily. All rights reserved.</p>
+                <p>© 2026 TheBuyingSavvy. All rights reserved.</p>
                 <p className="mt-2">We earn affiliate commissions to provide free, unbiased product recommendations.</p>
               </div>
             </div>

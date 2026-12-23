@@ -44,7 +44,7 @@ export function getOrganizationSchema(customBaseUrl?: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "Paisavasooldaily",
+    name: "TheBuyingSavvy",
     url: baseUrl,
     logo: `${baseUrl}/brand/logo-full.png`,
     description:
@@ -184,7 +184,7 @@ export function getProductSchema(product: any, customBaseUrl?: string) {
     category,
     brand: {
       "@type": "Brand",
-      name: cleanString(product.brand) || "Paisavasooldaily Curated",
+      name: cleanString(product.brand) || "TheBuyingSavvy Curated",
     },
     offers: {
       "@type": "Offer",

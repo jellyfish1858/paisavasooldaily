@@ -1,5 +1,5 @@
 /**
- * Validation utilities for Paisavasooldaily.
+ * Validation utilities for TheBuyingSavvy.
  */
 
 /**

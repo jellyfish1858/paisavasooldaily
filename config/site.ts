@@ -16,13 +16,13 @@ export function getSiteUrl(): string {
     return "http://localhost:3000";
   }
 
-  // Canonical production URL for Paisavasooldaily
+  // Canonical production URL for TheBuyingSavvy
   return "https://paisavasooldaily.worthly.workers.dev";
 }
 
 export const SITE_CONFIG = {
-  name: "Paisavasooldaily",
-  shortName: "Paisavasooldaily",
+  name: "TheBuyingSavvy",
+  shortName: "TheBuyingSavvy",
   description:
     "Independent editorial product research, Anti-Regret matrix analysis, and decision support before purchasing.",
   defaultOgImage: "/og-default.jpg",
