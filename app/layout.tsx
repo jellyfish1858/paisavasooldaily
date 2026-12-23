@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Navbar from "@/components/Navbar";
 import BeautyWelcomePopup from "@/components/BeautyWelcomePopup";
-import InstagramFollowCard from "@/components/InstagramFollowCard";
 import Link from "next/link";
 import Image from "next/image";
 import { getSiteUrl, CONTACT_EMAIL } from "@/config/site";
@@ -186,7 +185,6 @@ export default function RootLayout({
                     {CONTACT_EMAIL}
                   </a>
                 ) : null}
-                <InstagramFollowCard />
               </div>
             </div>
 

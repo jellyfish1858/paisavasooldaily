@@ -1,4 +1,3 @@
-import { INSTAGRAM_URL } from "./social.ts";
 import { CONTACT_EMAIL } from "../config/site.ts";
 
 function resolveBaseUrl(customUrl?: string): string {
@@ -61,7 +60,6 @@ export function getOrganizationSchema(customBaseUrl?: string) {
       areaServed: "IN",
       availableLanguage: ["en", "hi"],
     },
-    sameAs: [INSTAGRAM_URL],
   };
 }
 

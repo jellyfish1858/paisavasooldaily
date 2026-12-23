@@ -1209,33 +1209,37 @@ test('Admin Schema-Resilience: is_out_of_stock removed from forms and schema-cac
   assert.equal(extractUnmappedSchemaColumn(undefined), null);
 });
 
-test('Footer Instagram support link and Organization sameAs schema integrity', async () => {
+test('Single global footer and Instagram page link removed', async () => {
   const fs = await import('node:fs');
   const path = await import('node:path');
-  const { INSTAGRAM_URL, INSTAGRAM_HANDLE } = await import('../lib/social.ts');
   const { getOrganizationSchema } = await import('../lib/structured-data.ts');
 
-  // 1. Social constants integrity
-  assert.equal(INSTAGRAM_URL, 'https://www.instagram.com/smartchoice_storefront_/');
-  assert.equal(INSTAGRAM_HANDLE, '@smartchoice_storefront_');
+  // 1. Deleted Instagram social card and constants file
+  assert.equal(
+    fs.existsSync(path.resolve(process.cwd(), 'components/InstagramFollowCard.tsx')),
+    false,
+    'components/InstagramFollowCard.tsx must be deleted'
+  );
+  assert.equal(
+    fs.existsSync(path.resolve(process.cwd(), 'lib/social.ts')),
+    false,
+    'lib/social.ts must be deleted'
+  );
 
-  // 2. InstagramFollowCard component markup
-  const cardPath = path.resolve(process.cwd(), 'components/InstagramFollowCard.tsx');
-  assert.ok(fs.existsSync(cardPath), 'InstagramFollowCard component file must exist');
-  const cardContent = fs.readFileSync(cardPath, 'utf8');
-
-  assert.ok(cardContent.includes('target="_blank"'), 'Must target _blank for new tab');
-  assert.ok(cardContent.includes('rel="noopener noreferrer me"'), 'Must include noopener and noreferrer attributes');
-  assert.ok(cardContent.includes('Follow us on Instagram'), 'Must include text "Follow us on Instagram"');
-  assert.ok(cardContent.includes('{INSTAGRAM_HANDLE}'), 'Must render Instagram handle');
-  assert.ok(cardContent.includes('aria-label='), 'Must provide accessible aria-label');
-  assert.ok(cardContent.includes('Support us for daily product research'), 'Must include support caption');
-
-  // 3. Single global footer in root layout and zero duplicate footer in product page
+  // 2. Single global footer in root layout without InstagramFollowCard
   const layoutPath = path.resolve(process.cwd(), 'app/layout.tsx');
   const layoutContent = fs.readFileSync(layoutPath, 'utf8');
   assert.ok(layoutContent.includes('<footer'), 'app/layout.tsx must render the global footer');
-  assert.ok(layoutContent.includes('<InstagramFollowCard />'), 'app/layout.tsx footer must render InstagramFollowCard');
+  assert.equal(
+    layoutContent.includes('InstagramFollowCard'),
+    false,
+    'app/layout.tsx must not reference InstagramFollowCard'
+  );
+  assert.equal(
+    layoutContent.includes('smartchoice_storefront_'),
+    false,
+    'app/layout.tsx must not contain the removed Instagram handle'
+  );
 
   const productPagePath = path.resolve(process.cwd(), 'app/product/[id]/page.tsx');
   const productPageContent = fs.readFileSync(productPagePath, 'utf8');
@@ -1245,17 +1249,24 @@ test('Footer Instagram support link and Organization sameAs schema integrity', a
     'app/product/[id]/page.tsx must NOT contain a duplicate footer tag'
   );
   assert.equal(
-    productPageContent.includes('<InstagramFollowCard />'),
+    productPageContent.includes('InstagramFollowCard'),
     false,
-    'app/product/[id]/page.tsx must not import or render duplicate InstagramFollowCard'
+    'app/product/[id]/page.tsx must not reference InstagramFollowCard'
   );
 
-  // 4. Organization schema sameAs array includes Instagram URL
+  // 3. Organization schema no longer includes removed Instagram sameAs link
   const orgSchema = getOrganizationSchema();
-  assert.ok(Array.isArray(orgSchema.sameAs), 'Organization schema sameAs must be an array');
-  assert.ok(
-    orgSchema.sameAs.includes('https://www.instagram.com/smartchoice_storefront_/'),
-    'Organization schema sameAs must include Instagram URL'
+  assert.equal(
+    'sameAs' in orgSchema,
+    false,
+    'Organization schema must not include sameAs with removed Instagram link'
+  );
+
+  const homePageContent = fs.readFileSync(path.resolve(process.cwd(), 'app/page.tsx'), 'utf8');
+  assert.equal(
+    homePageContent.includes('INSTAGRAM_URL'),
+    false,
+    'app/page.tsx must not reference INSTAGRAM_URL'
   );
 });
 
