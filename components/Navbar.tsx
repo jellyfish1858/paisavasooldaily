@@ -14,13 +14,13 @@ export function Navbar() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group focus:outline-none" aria-label="TheBuyingSavvy Homepage">
-            <div className="relative w-8 h-8 sm:w-10 sm:h-10 rounded-xl overflow-hidden border border-white/15 shadow-md shadow-blue-500/10 group-hover:shadow-blue-500/30 group-hover:border-blue-400/40 transition-all shrink-0">
+            <div className="relative w-8 h-8 sm:w-10 sm:h-10 rounded-xl overflow-hidden bg-white border border-white/15 shadow-md shadow-blue-500/10 group-hover:shadow-blue-500/30 group-hover:border-blue-400/40 transition-all shrink-0">
               <Image
                 src="/brand/logo-full.png"
                 alt="TheBuyingSavvy"
                 fill
                 sizes="(max-width: 640px) 32px, 40px"
-                className="object-cover group-hover:scale-105 transition-transform duration-300"
+                className="object-contain group-hover:scale-105 transition-transform duration-300"
                 priority
               />
             </div>
