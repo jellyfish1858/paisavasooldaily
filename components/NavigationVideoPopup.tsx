@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import { Search, Play, ArrowRight, X } from "lucide-react";
 import {
@@ -13,6 +13,7 @@ export { NAV_VIDEO_POPUP_STORAGE_KEY, OPEN_NAV_VIDEO_EVENT };
 
 export default function NavigationVideoPopup() {
   const [isOpen, setIsOpen] = useState(false);
+  const videoRef = useRef<HTMLVideoElement | null>(null);
   const router = useRouter();
   const pathname = usePathname();
 
@@ -73,6 +74,13 @@ export default function NavigationVideoPopup() {
 
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
+
+    // Ensure seamless muted autoplay starts reliably across browsers
+    const videoEl = videoRef.current;
+    if (videoEl) {
+      videoEl.muted = true;
+      videoEl.play().catch(() => {});
+    }
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -170,18 +178,21 @@ export default function NavigationVideoPopup() {
             </p>
           </div>
 
-          {/* Styled Video Frame */}
+          {/* Styled Video Frame (Pure looping animation, no player controls) */}
           <div className="relative overflow-hidden rounded-2xl border border-blue-500/30 bg-slate-950 shadow-xl shadow-blue-950/60 ring-1 ring-white/5 aspect-video mb-4">
             <video
+              ref={videoRef}
               src="/videos/navigation-guide.mp4"
               autoPlay
               muted
               loop
               playsInline
-              controls
-              preload="metadata"
+              preload="auto"
+              disablePictureInPicture
+              disableRemotePlayback
+              controlsList="nodownload noplaybackrate noremoteplayback"
               aria-label="11-second navigation walkthrough showing how to search for products on TheBuyingSavvy"
-              className="h-full w-full object-contain bg-slate-950"
+              className="h-full w-full object-contain bg-slate-950 pointer-events-none select-none"
             />
           </div>
 
