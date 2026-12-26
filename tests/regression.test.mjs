@@ -1566,6 +1566,8 @@ test('NavigationVideoPopup follows BeautyWelcomePopup with valid video asset and
   assert.ok(fs.existsSync(navPopupPath), 'components/NavigationVideoPopup.tsx must exist');
   const navPopup = fs.readFileSync(navPopupPath, 'utf8');
   assert.ok(navPopup.includes('/videos/navigation-guide.mp4'), 'Must reference navigation-guide.mp4');
+  assert.ok(navPopup.includes('autoPlay') && navPopup.includes('loop') && navPopup.includes('muted') && navPopup.includes('playsInline'), 'Must loop seamlessly muted inline');
+  assert.equal(/\n\s+controls\s*\r?\n/.test(navPopup), false, 'Must NOT show native video player controls/timeline');
   assert.ok(navPopup.includes('Try the Search Box Now'), 'Must include primary Try Search CTA');
   assert.ok(navPopup.includes('Find Any Product in Seconds'), 'Must include headline above video');
   assert.ok(navPopup.includes('Amazon, Flipkart, or Meesho'), 'Must mention supported stores');
