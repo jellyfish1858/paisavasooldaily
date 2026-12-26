@@ -2,7 +2,10 @@
 
 import { useState, useEffect } from "react";
 import { useRouter, usePathname } from "next/navigation";
-import { BEAUTY_WELCOME_POPUP_STORAGE_KEY } from "@/lib/validation";
+import {
+  BEAUTY_WELCOME_POPUP_STORAGE_KEY,
+  OPEN_NAV_VIDEO_EVENT,
+} from "@/lib/validation";
 
 export { BEAUTY_WELCOME_POPUP_STORAGE_KEY };
 
@@ -38,6 +41,8 @@ export default function BeautyWelcomePopup() {
       // Ignore storage errors in restricted contexts
     }
     setIsOpen(false);
+    // Trigger the follow-up navigation video walkthrough popup
+    window.dispatchEvent(new CustomEvent(OPEN_NAV_VIDEO_EVENT));
   };
 
   const handleVisitBeauty = () => {

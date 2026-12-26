@@ -1533,6 +1533,61 @@ test('Rebrand to TheBuyingSavvy: Navbar, Footer, Logo assets, and Metadata integ
   assert.ok(homeMeta.title.includes('TheBuyingSavvy'), 'Home meta title must include TheBuyingSavvy');
 });
 
+test('NavigationVideoPopup follows BeautyWelcomePopup with valid video asset and themed copy', async () => {
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+  const {
+    NAV_VIDEO_POPUP_STORAGE_KEY,
+    OPEN_NAV_VIDEO_EVENT,
+  } = await import('../lib/validation.ts');
+
+  assert.equal(NAV_VIDEO_POPUP_STORAGE_KEY, 'thebuyingsavvy_nav_video_seen_v1');
+  assert.equal(OPEN_NAV_VIDEO_EVENT, 'thebuyingsavvy:open-nav-video');
+
+  // 1. Video asset exists and is within Cloudflare Workers 25 MB limit
+  const videoPath = path.resolve(process.cwd(), 'public/videos/navigation-guide.mp4');
+  assert.ok(fs.existsSync(videoPath), 'public/videos/navigation-guide.mp4 must exist');
+  const videoSize = fs.statSync(videoPath).size;
+  assert.ok(videoSize > 100000, 'Video file must not be empty');
+  assert.ok(videoSize < 25 * 1024 * 1024, 'Video file must be under 25 MB for Cloudflare Workers');
+
+  // 2. BeautyWelcomePopup dispatches OPEN_NAV_VIDEO_EVENT when closed/passed
+  const beautyPopup = fs.readFileSync(
+    path.resolve(process.cwd(), 'components/BeautyWelcomePopup.tsx'),
+    'utf8'
+  );
+  assert.ok(
+    beautyPopup.includes('OPEN_NAV_VIDEO_EVENT'),
+    'BeautyWelcomePopup must dispatch OPEN_NAV_VIDEO_EVENT when passed'
+  );
+
+  // 3. NavigationVideoPopup component markup and honest copy
+  const navPopupPath = path.resolve(process.cwd(), 'components/NavigationVideoPopup.tsx');
+  assert.ok(fs.existsSync(navPopupPath), 'components/NavigationVideoPopup.tsx must exist');
+  const navPopup = fs.readFileSync(navPopupPath, 'utf8');
+  assert.ok(navPopup.includes('/videos/navigation-guide.mp4'), 'Must reference navigation-guide.mp4');
+  assert.ok(navPopup.includes('Try the Search Box Now'), 'Must include primary Try Search CTA');
+  assert.ok(navPopup.includes('Find Any Product in Seconds'), 'Must include headline above video');
+  assert.ok(navPopup.includes('Amazon, Flipkart, or Meesho'), 'Must mention supported stores');
+  assert.ok(navPopup.includes('Continue Browsing'), 'Must include dismiss button');
+  assert.ok(navPopup.includes('/secure-admin-panel'), 'Must skip admin panel');
+  for (const banned of ['verified', 'authentic', 'genuine', 'tested', 'guaranteed']) {
+    assert.equal(
+      new RegExp(`\\b${banned}\\b`, 'i').test(navPopup),
+      false,
+      `NavigationVideoPopup must not contain unbacked claim "${banned}"`
+    );
+  }
+
+  // 4. Mounted globally in app/layout.tsx after BeautyWelcomePopup
+  const layoutContent = fs.readFileSync(path.resolve(process.cwd(), 'app/layout.tsx'), 'utf8');
+  assert.ok(layoutContent.includes('<NavigationVideoPopup />'), 'app/layout.tsx must mount NavigationVideoPopup');
+  assert.ok(
+    layoutContent.indexOf('<BeautyWelcomePopup />') < layoutContent.indexOf('<NavigationVideoPopup />'),
+    'NavigationVideoPopup must be mounted after BeautyWelcomePopup'
+  );
+});
+
 
 
 
