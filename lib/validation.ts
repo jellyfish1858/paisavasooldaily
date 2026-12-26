@@ -125,6 +125,12 @@ export function getYouTubeEmbedUrl(url?: string | null): string | null {
 export const BEAUTY_WELCOME_POPUP_STORAGE_KEY = "smartchoice_beauty_welcome_seen_v1";
 
 /**
+ * Storage key and custom event for the follow-up Navigation Video Guide Popup.
+ */
+export const NAV_VIDEO_POPUP_STORAGE_KEY = "thebuyingsavvy_nav_video_seen_v1";
+export const OPEN_NAV_VIDEO_EVENT = "thebuyingsavvy:open-nav-video";
+
+/**
  * Extracts unmapped column names reported by PostgREST / Supabase schema cache errors.
  * e.g. "Could not find the 'is_out_of_stock' column of 'products' in the schema cache"
  */

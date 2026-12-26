@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Navbar from "@/components/Navbar";
 import BeautyWelcomePopup from "@/components/BeautyWelcomePopup";
+import NavigationVideoPopup from "@/components/NavigationVideoPopup";
 import Link from "next/link";
 import Image from "next/image";
 import { getSiteUrl, CONTACT_EMAIL } from "@/config/site";
@@ -102,6 +103,7 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-grow">{children}</main>
         <BeautyWelcomePopup />
+        <NavigationVideoPopup />
 
         <footer className="border-t border-white/10 px-4 py-12 bg-gradient-to-b from-slate-900 to-slate-950 mt-auto">
           <div className="max-w-7xl mx-auto">
